@@ -1,4 +1,4 @@
-# 👉 [Öppna appen här](https://<användarnamn>.github.io/<repo-namn>/)
+# 👉 [Öppna appen här]([https://<användarnamn>.github.io/<repo-namn>/](https://mrsandman36.github.io/Spelkvall/))
 
 # Spelkväll
 
