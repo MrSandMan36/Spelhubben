@@ -1,3 +1,5 @@
+# 👉 [Öppna appen här](https://<användarnamn>.github.io/<repo-namn>/)
+
 # Spelkväll
 
 Brädspelskväll i mobilen. Öppna sidan i Safari på iPhone → Dela → Lägg till på hemskärmen.
