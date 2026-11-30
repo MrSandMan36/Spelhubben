@@ -3,6 +3,5 @@
 
 # Spelkväll
 
-Brädspelskväll i mobilen. Öppna sidan i Safari på iPhone → Dela → Lägg till på hemskärmen.
-
-Den som dukar fram ett bord blir värd – spelet körs på värdens telefon och de andra går med med rumskoden.
+Brädspelskväll i mobilen eller på datorn.
+Den som dukar fram ett bord blir värd, spelet körs på värdens telefon och de andra går med med rumskoden.
