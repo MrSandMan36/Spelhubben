@@ -1,5 +1,5 @@
-// Spelkväll 5622653b57: sparar appen i telefonen så att den startar utan internet.
-const CACHE = 'spelkvall-5622653b57';
+// Spelkväll 7f33ab0ef1: sparar appen i telefonen så att den startar utan internet.
+const CACHE = 'spelkvall-7f33ab0ef1';
 const FILES = ["./","./index.html","./manifest.webmanifest","./icon.svg","./icon-180.png","./icon-192.png","./icon-512.png"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {
@@ -9,6 +9,7 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  if (new URL(req.url).pathname.endsWith('/version.json')) return; // alltid direkt från nätet
   const key = req.mode === 'navigate' ? './index.html' : req;
   e.respondWith(caches.open(CACHE).then(async c => {
     const hit = await c.match(key, { ignoreSearch: true });
