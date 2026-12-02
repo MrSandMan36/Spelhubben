@@ -30,4 +30,4 @@ Profilen finns bara i den här webbläsaren. Spara den: **Din profil → Flytta 
 - Har värden en annan version än du säger appen till.
 - Något konstigt? **Inställningar → Rapportera ett fel → Kopiera rapporten** och skicka den till den som har gjort appen.
 
-Version 10.19.
+Version 10.20.
