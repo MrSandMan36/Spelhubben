@@ -1,5 +1,5 @@
-// Spelhubben aa4fdb5878: sparar appen i telefonen så att den startar utan internet.
-const CACHE = 'spelkvall-aa4fdb5878';
+// Spelhubben 2c07a15cbb: sparar appen i telefonen så att den startar utan internet.
+const CACHE = 'spelkvall-2c07a15cbb';
 const FILES = ["./","./index.html","./manifest.webmanifest","./icon.svg","./icon-180.png","./icon-192.png","./icon-512.png"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {
