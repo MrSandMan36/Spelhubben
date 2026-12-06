@@ -3,6 +3,10 @@
 Sällskapsspel för flera telefoner: Agentnätet (i stil med Avalon), Rådet (i stil med Secret Hitler) och Imposter.
 Appen körs i webbläsaren. Den kräver inget konto, och allt sparas lokalt på telefonen.
 
+## [Klicka här för att öppna appen](https://mrsandman36.github.io/Spelhubben/)
+
+<img width="1919" height="1199" alt="image" src="https://github.com/user-attachments/assets/869596df-5f88-4bfb-8918-f484dcafa9e8" />
+
 ## Installera
 
 Öppna länken i telefonens webbläsare och lägg till sidan på hemskärmen. Då öppnas den i helskärm och fungerar utan internet.
