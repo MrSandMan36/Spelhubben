@@ -30,4 +30,4 @@ Med den återställer du namn, bild, musikval och egna namn på en annan enhet.
 När en ny version finns visar appen en ruta med en knapp för att uppdatera. Om värden har en annan version än du visas en varning.
 Fel rapporteras under Inställningar, Rapportera ett fel. Rapporten innehåller version och enhet och kan kopieras eller delas.
 
-Version 10.22
+Version 10.23
