@@ -90,4 +90,4 @@ Under *Inställningar → Rapportera ett fel*. Rapporten innehåller version och
 </details>
 
 <br>
-<p align="center"><sub>Version 11.3.3</sub></p>
+<p align="center"><sub>Version 11.4</sub></p>

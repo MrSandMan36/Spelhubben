@@ -6,6 +6,12 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://mrsandman36.github.io/Spelhubben/manifest.webmanifest"
+    }
+  ],
   "background_color": "#2a1f17",
   "theme_color": "#2a1f17",
   "icons": [
