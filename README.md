@@ -13,12 +13,12 @@ Ni sitter runt samma bord. En telefon dukar fram, de andra skannar en QR-kod, oc
 
 ## Spelen
 
-### 🕵️ Agentnätet
-**Stockholm 1953 · 3–10 spelare · 20–40 min**
+### 🔮 Merlins hemlighet
+**Riddarna mot förrädarna · 3–10 spelare · 20–40 min**
 
-Agenterna ska klara fem uppdrag, men några av dem är mullvadar. Ledaren sätter ihop ett lag, alla röstar, och laget lägger sina kort i hemlighet. Oftast räcker ett enda sabotage. Efter varje uppdrag vet ni lite mer, och misstänker lite fler.
+Riddarna vid kung Arthurs bord ska klara tre av fem uppdrag, men några av dem är förrädare. Ledaren sätter ihop ett lag, alla röstar, och laget lägger sina kort i hemlighet. Oftast räcker det att en enda sviker. Efter varje uppdrag vet ni lite mer, och misstänker lite fler.
 
-![Agentnätet: omröstning om laget](bilder/agentnatet.jpg)
+![Merlins hemlighet: omröstning om laget](bilder/agentnatet.jpg)
 
 ### 🕯️ Rådet
 **Ljuset mot skuggan · 3–10 spelare · 25–45 min**
@@ -45,7 +45,7 @@ Varje spelare ser sin egen roll, sitt eget ord och sina egna kort. Bordet visas 
 
 <table>
   <tr>
-    <td><img src="bilder/mobil-agentnatet.jpg" alt="Agentnätet på mobilen"></td>
+    <td><img src="bilder/mobil-agentnatet.jpg" alt="Merlins hemlighet på mobilen"></td>
     <td><img src="bilder/mobil-imposter.jpg" alt="Imposter på mobilen"></td>
     <td><img src="bilder/mobil-slutrapport.jpg" alt="Slutrapporten efter ett parti"></td>
   </tr>
@@ -90,4 +90,4 @@ Under *Inställningar → Rapportera ett fel*. Rapporten innehåller version och
 </details>
 
 <br>
-<p align="center"><sub>Version 12.11.1</sub></p>
+<p align="center"><sub>Version 12.12</sub></p>
