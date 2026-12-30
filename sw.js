@@ -1,5 +1,5 @@
-// Spelhubben 1bc4609b1b: sparar appen i telefonen så att den startar utan internet.
-const CACHE = 'spelkvall-1bc4609b1b';
+// Spelhubben 151ce67833: sparar appen i telefonen så att den startar utan internet.
+const CACHE = 'spelkvall-151ce67833';
 const FILES = ["./","./manifest.webmanifest","./icon.svg","./icon-180.png","./icon-192.png","./icon-512.png"];
 // Musiken och effekterna ligger i en egen cache som finns kvar när appen får en ny version. Varje fil sparas första
 // gången den spelas och hämtas sedan inte igen, förrän innehållet (hashen) är ett annat.
